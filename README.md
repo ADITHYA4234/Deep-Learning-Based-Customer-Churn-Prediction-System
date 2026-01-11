@@ -1,5 +1,4 @@
 # Deep-Learning-Based-Customer-Churn-Prediction-System
-# Deep Learning Based Customer Churn Prediction System
 
 ## Project Description
 Customer churn refers to the situation where customers stop using a company’s services. Predicting customer churn is important for businesses so that they can take early actions to retain customers. In this project, a Deep Learning model is developed to predict whether a customer will churn based on their behavioral and demographic data.
